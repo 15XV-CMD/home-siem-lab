@@ -45,6 +45,6 @@ These gaps are addressed by a custom rule in Stage 4, which raises a high-severi
 |---|---|
 | `screenshots/07b-powershell-sysmon-alerts.png` | Encoded command alert (rule 92057, level 12) |
 | `screenshots/07c-encoded-command-detail.png` | Alert detail – rule 92057, T1059.001 |
-| `screenshots/07d-encoded-command-detail.png` | Alert detail – full command line, elevated integrity |
-| `screenshots/07e-download-detected.png` | DownloadString caught only by generic rule 92027 (level 4) |
+| `screenshots/07d-download-detected.png` | DownloadString caught only by generic rule 92027 (level 4) |
+| `screenshots/07e-encoded-command-detail.png` | Alert detail – full command line, elevated integrity |
 | `screenshots/07f-hidden-detected.png` | Hidden/bypass caught only by generic rule 92027 (level 4) |
